@@ -1,0 +1,7 @@
+F41 – Life Cycle of Taenia solium
+Source: Centers for Disease Control and Prevention, Public Health Image Library (PHIL), ID 30628.
+Content provider: CDC / Dr. Mae Melvin (1977).
+Public domain; attribution included on image.
+Free source: https://wwwn.cdc.gov/phil/Details.aspx?pid=30628
+Image: https://wwwn.cdc.gov/phil/PHIL_Images/30628/30628_lores.jpg
+Replacement: lossless WebP conversion of the CDC image with a separate attribution footer; original diagram and labels preserved.
